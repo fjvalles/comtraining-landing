@@ -8,10 +8,6 @@ items:
     submenu:
       - text: Talleres Alto Impacto
         url: /servicios/talleres-alto-impacto/
-      - text: Coaching Aplicado
-        url: /servicios/coaching-aplicado/
-      - text: Productividad + IA
-        url: /servicios/medicion-de-productividad/
       - text: Gestión Cambio + IA
         url: /servicios/gestion-cambio-organizacional/
       - text: Clima y Cultura + IA
