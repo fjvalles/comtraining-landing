@@ -2,9 +2,9 @@
 layout: post
 title: Liderazgo en tiempos de crisis
 date: 2025-07-15T11:37:00.000-04:00
-post_image: /assets/uploads/liderazgo-de-crisis.png
-first_image: /assets/uploads/enseñanza-comtraining.png
-second_image: /assets/uploads/b2.jpg
+post_image: /assets/uploads/engranajes_434x280.png
+first_image: /assets/uploads/engranajes_434x280.png
+second_image: /assets/uploads/engranajes_434x280.png
 comments: false
 tags:
   - tecnologia
