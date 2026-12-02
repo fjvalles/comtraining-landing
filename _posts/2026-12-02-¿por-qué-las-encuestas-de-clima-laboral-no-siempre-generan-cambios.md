@@ -6,7 +6,7 @@ post_image: /assets/uploads/imagen_articulo_clima_992x772.png
 first_image: /assets/uploads/imagen_articulo_clima_992x772.png
 second_image: /assets/uploads/imagen_articulo_clima_992x772.png
 author_name: Comtraining
-comments: true
+comments: false
 tags:
   - clima laboral
 ---
