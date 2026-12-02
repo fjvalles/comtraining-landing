@@ -14,5 +14,7 @@ items:
         url: /servicios/clima-cultura-organizacional/
       - text: Comtraining Academy
         url: /servicios/comtraining-academy/
+      - text: Executive Coaching
+        url: /servicios/executive-coaching
   - text: Blog
     url: /blog
