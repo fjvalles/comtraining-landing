@@ -2,9 +2,9 @@
 layout: post
 title: La coalición para el cambio
 date: 2026-07-28T11:37:00.000-04:00
-post_image: /assets/uploads/gestion-del-cambio.png
-first_image: /assets/uploads/enseñanza-comtraining.png
-second_image: /assets/uploads/b2.jpg
+post_image: /assets/uploads/cubos_434x280.png
+first_image: /assets/uploads/cubos_434x280.png
+second_image: /assets/uploads/cubos_434x280.png
 comments: false
 tags:
   - gestion del cambio
