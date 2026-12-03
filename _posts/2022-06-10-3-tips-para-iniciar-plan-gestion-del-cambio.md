@@ -8,11 +8,11 @@ second_image: /assets/uploads/b2.jpg
 comments: false
 tags:
   - educacion
-  - gestion del cambio
+  - Equipos y transformación
 post_id: 3
 author_name: Comtraining
 categories:
-  - tips
+  - Equipos y transformación
 ---
 <p>El cambio es situacional. Es una interrupción de las expectativas (por ejemplo, un nuevo proyecto, nuevo CEO, nuevas funciones, políticas, procesos, tecnología, etc.). Cada cambio, incluso el más anhelado, requiere dejar algo atrás y soltarlo.</p>
 <blockquote>
