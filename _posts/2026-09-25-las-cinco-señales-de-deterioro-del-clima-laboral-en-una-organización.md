@@ -6,7 +6,7 @@ post_image: /assets/uploads/clima-laboral-malo.png
 first_image: /assets/uploads/clima-laboral-malo.png
 second_image: /assets/uploads/clima-laboral-malo.png
 author_name: Francisco Vallés
-comments: true
+comments: false
 tags:
   - Clima Laboral
 categories:
