@@ -7,6 +7,8 @@ first_image: /assets/uploads/enseñanza-comtraining.png
 second_image: /assets/uploads/b1.jpg
 author_name: Francisco Vallés
 comments: false
+tags:
+  - Liderazgo
 categories:
   - liderazgo
 ---
