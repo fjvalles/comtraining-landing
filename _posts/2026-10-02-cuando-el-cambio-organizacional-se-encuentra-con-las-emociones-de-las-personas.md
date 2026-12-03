@@ -6,7 +6,7 @@ post_image: /assets/uploads/cambio_emociones_434x280.png
 first_image: /assets/uploads/cambio_emociones_434x280.png
 second_image: /assets/uploads/cambio_emociones_434x280.png
 author_name: Francisco Vallés
-comments: true
+comments: false
 tags:
   - Equipos y transformación
 categories:
