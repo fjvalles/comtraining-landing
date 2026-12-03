@@ -16,7 +16,7 @@ Hay costos que aparecen en los estados financieros. Y hay otros que nunca llegan
 
 **Lo que se ve.** La rotación, el ausentismo y las licencias médicas son la parte visible. Cada persona que se va se lleva conocimiento, relaciones y experiencia. Reemplazarla exige reclutar, seleccionar, capacitar y esperar meses hasta que el nuevo integrante alcance el ritmo de quien se fue. Y, como suele ocurrir, se van primero quienes tienen más alternativas.
 
-**Lo que se intuye.** Más difícil de medir es el presentismo: personas que asisten, pero ya no están. Cumplen el horario, pero no aportan ideas. Hacen lo justo, nunca lo extra. A esto se suman los errores que aumentan con el desgaste, los conflictos que consumen horas de gestión y la lentitud de equipos que han dejado de confiar entre sí.
+**Lo que se intuye.** Más difícil de medir es el presentismo: personas que asisten, pero ya no están. Cumplen el horario, pero no aportan ideas. Hacen lo justo, nunca algo extra. A esto se suman los errores que aumentan con el desgaste, los conflictos que consumen horas de gestión y la lentitud de equipos que han dejado de confiar entre sí.
 
 **Lo que no se ve.** La capa más profunda es la que más cuesta. Es la innovación que no ocurre porque nadie se arriesga a proponer. Es la reputación que se deteriora cuando los colaboradores hablan de su trabajo fuera de la empresa. Es el talento que nunca postula porque ya escuchó cómo se vive adentro.
 
