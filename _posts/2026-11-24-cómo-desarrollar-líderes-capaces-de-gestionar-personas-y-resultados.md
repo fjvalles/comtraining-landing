@@ -14,7 +14,7 @@ categories:
 ---
 En muchas organizaciones se repite una misma historia. Alguien destaca por su desempeño técnico, cumple sus metas y resuelve problemas con eficacia. Entonces lo ascienden. Y, de un día para otro, su trabajo ya no consiste en hacer, sino en lograr que otros hagan.
 
-Nadie le enseñó ese oficio. Se esperaba que lo aprendiera solo. La verdad detrás de muchos equipos desgastados no es la mala intención de sus jefes. Es que fueron elegidos por lo que sabían hacer, no por su capacidad de liderar a quienes lo hacen.
+Nadie le enseñó ese rol. Se esperaba que lo aprendiera solo. La verdad detrás de muchos equipos desgastados no es la mala intención de sus jefes. Es que fueron elegidos por lo que sabían hacer, no por su capacidad de liderar a quienes lo hacen.
 
 Existe una falsa disyuntiva que conviene desarmar. Se habla de líderes "orientados a resultados" y de líderes "orientados a personas", como si fueran caminos opuestos. No lo son. Los resultados sostenibles siempre pasan por las personas. Y cuidar a las personas sin exigir resultados tampoco es liderazgo: es postergar una conversación difícil.
 
