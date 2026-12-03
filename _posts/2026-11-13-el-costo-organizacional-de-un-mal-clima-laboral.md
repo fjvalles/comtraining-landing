@@ -5,7 +5,7 @@ date: 2026-11-12T22:47:00.000-03:00
 post_image: /assets/uploads/costo_clima_434x280.png
 first_image: /assets/uploads/costo_clima_434x280.png
 second_image: /assets/uploads/costo_clima_434x280.png
-author_name: Francisco Vallés
+author_name: Comtraining
 comments: false
 tags:
   - Clima Laboral
