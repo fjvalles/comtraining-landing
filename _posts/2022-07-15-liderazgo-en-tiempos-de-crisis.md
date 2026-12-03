@@ -12,7 +12,7 @@ tags:
 post_id: 2
 author_name: Comtraining
 categories:
-  - tips
+  - Liderazgo
 ---
 <p>Las acciones de un líder en tiempos de crisis son seguidas de cerca por sus colaboradores. Estas tienen un impacto profundo en la cultura de la empresa y en el comportamiento de los empleados.</p>
 <blockquote>
