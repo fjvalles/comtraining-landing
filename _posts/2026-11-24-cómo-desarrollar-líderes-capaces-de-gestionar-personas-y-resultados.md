@@ -2,11 +2,11 @@
 layout: post
 title: Cómo desarrollar líderes capaces de gestionar personas y resultados
 date: 2026-11-23T23:29:00.000-03:00
-post_image: /assets/uploads/desarrollo_lideres_434x280.png
-first_image: /assets/uploads/desarrollo_lideres_434x280.png
-second_image: /assets/uploads/desarrollo_lideres_434x280.png
+post_image: /assets/uploads/desarrollo_lideres_434x280_nitida.png
+first_image: /assets/uploads/desarrollo_lideres_434x280_nitida.png
+second_image: /assets/uploads/desarrollo_lideres_434x280_nitida.png
 author_name: Francisco Vallés
-comments: true
+comments: false
 tags:
   - Liderazgo
 categories:
