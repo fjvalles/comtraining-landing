@@ -12,8 +12,6 @@ tags:
 categories:
   - Coaching ejecutivo
 ---
-## Coaching ejecutivo: cómo transformar el potencial en resultados
-
 En casi todas las organizaciones hay una palabra que se repite en las evaluaciones de desempeño: potencial. "Tiene mucho potencial." "Es una persona de alto potencial." La frase suena a elogio. Pero, si te detienes a observar con atención, descubres que también encierra una pregunta incómoda: si el potencial es tanto, ¿por qué los resultados no llegan? El potencial es una promesa. Los resultados son una práctica. Y entre ambos hay una distancia que no se recorre con más conocimiento técnico, sino con algo más sutil, que es la forma en que una persona se mira a sí misma, gestiona lo que siente y se relaciona con los demás.
 
 Ahí es donde el coaching ejecutivo hace su trabajo. Un buen proceso de coaching no entrega respuestas. Ayuda a descubrir qué está impidiendo usar las que ya se tienen. Y lo hace a través de tres movimientos.
