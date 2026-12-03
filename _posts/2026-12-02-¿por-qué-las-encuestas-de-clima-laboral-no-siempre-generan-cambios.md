@@ -2,9 +2,9 @@
 layout: post
 title: ¿Por qué las encuestas de clima laboral no siempre generan cambios?
 date: 2026-12-02T01:06:00.000-03:00
-post_image: /assets/uploads/imagen_articulo_clima_434x280_final.png
-first_image: /assets/uploads/imagen_articulo_clima_434x280_final.png
-second_image: /assets/uploads/imagen_articulo_clima_434x280_final.png
+post_image: /assets/uploads/imagen_medir_434x280_sin_texto_a.png
+first_image: /assets/uploads/imagen_medir_434x280_sin_texto_a.png
+second_image: /assets/uploads/imagen_medir_434x280_sin_texto_a.png
 author_name: Comtraining
 comments: false
 tags:
