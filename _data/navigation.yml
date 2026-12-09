@@ -8,7 +8,7 @@ items:
     submenu:
       - text: Talleres Alto Impacto
         url: /servicios/talleres-alto-impacto/
-      - text: Gestión Cambio + IA
+      - text: Organizational Development
         url: /servicios/gestion-cambio-organizacional/
       - text: Organizational Climate & Culture
         url: /servicios/clima-cultura-organizacional/
