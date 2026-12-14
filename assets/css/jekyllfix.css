@@ -73,3 +73,18 @@ h5.search-post-title {
         font-size: 18.25pt; /* antes 27px = 20.25pt */
     }
 }
+
+/* Misión y visión: 2 puntos menos que el tamaño original en cada ancho de pantalla */
+.feature-area .right-headline h2 {
+    font-size: 28pt; /* antes 40px = 30pt */
+}
+@media (min-width: 992px) and (max-width: 1200px) {
+    .feature-area .right-headline h2 {
+        font-size: 22pt; /* antes 32px = 24pt */
+    }
+}
+@media (max-width: 992px) {
+    .feature-area .right-headline h2 {
+        font-size: 17.5pt; /* antes 26px = 19.5pt */
+    }
+}
