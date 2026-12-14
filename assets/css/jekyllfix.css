@@ -42,3 +42,8 @@ h5.search-post-title {
     font-size: 18px;
     line-height: normal;
 }
+
+/* Logos de clientes en escala de grises */
+.single-brand-item img {
+    filter: grayscale(100%);
+}
