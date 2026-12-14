@@ -47,3 +47,9 @@ h5.search-post-title {
 .single-brand-item img {
     filter: grayscale(100%);
 }
+
+/* Logo del encabezado: misma altura que el logo anterior (128x46) */
+.logo img {
+    height: 46px;
+    width: auto;
+}
