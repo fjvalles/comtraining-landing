@@ -53,3 +53,23 @@ h5.search-post-title {
     height: 46px;
     width: auto;
 }
+
+/* Frase principal de la portada: 2 puntos menos que el tamaño original en cada ancho de pantalla */
+.intro-home .title-2 {
+    font-size: 35.5pt; /* antes 50px = 37.5pt */
+}
+@media (min-width: 992px) and (max-width: 1200px) {
+    .intro-home .title-2 {
+        font-size: 29.5pt; /* antes 42px = 31.5pt */
+    }
+}
+@media (min-width: 768px) and (max-width: 992px) {
+    .intro-home .title-2 {
+        font-size: 20.5pt; /* antes 30px = 22.5pt */
+    }
+}
+@media (max-width: 767px) {
+    .intro-home .title-2 {
+        font-size: 18.25pt; /* antes 27px = 20.25pt */
+    }
+}
