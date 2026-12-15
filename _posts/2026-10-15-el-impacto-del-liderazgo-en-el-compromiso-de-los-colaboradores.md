@@ -13,8 +13,6 @@ categories:
   - Liderazgo
   - Liderazgo
 ---
-## El impacto del liderazgo en el compromiso de los colaboradores
-
 Las personas no renuncian a las empresas. Renuncian a sus jefes. La frase se ha repetido tanto que corre el riesgo de perder fuerza. Pero, si te detienes a observar con atención, descubres que encierra algo más profundo. El compromiso no se decreta desde la gerencia. Se construye, o se destruye, en la relación cotidiana con quien lidera.
 
 Mira tu propia historia laboral. Los lugares donde diste lo mejor de ti rara vez fueron los de mejor sueldo o mejor infraestructura. Fueron aquellos donde alguien creyó en ti, te habló con honestidad y te hizo sentir que tu trabajo importaba. Eso no es casualidad. Es liderazgo.
