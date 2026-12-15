@@ -116,3 +116,32 @@ h5.search-post-title {
         margin-top: 50px;
     }
 }
+
+/* Portada: la altura se ajusta al contenido para no cortar el botón.
+   Fondo y contenido comparten la misma celda; la sección toma la altura del más alto. */
+.intro-home {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+}
+.intro-home > .bg-wrapper,
+.intro-home > .intro-content {
+    grid-area: 1 / 1;
+}
+.intro-home > .intro-content {
+    position: relative;
+    top: 0;
+    margin-top: 0;
+    align-self: center;
+    padding: 190px 0 98px;
+}
+@media (max-width: 991px) {
+    .intro-home > .intro-content {
+        align-self: start;
+        padding: 140px 0 40px;
+    }
+}
+@media (max-width: 767px) {
+    .intro-home > .intro-content {
+        padding-top: 80px;
+    }
+}
