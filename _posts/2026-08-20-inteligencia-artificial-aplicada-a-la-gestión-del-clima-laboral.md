@@ -5,7 +5,7 @@ date: 2026-08-19T22:10:00.000-04:00
 post_image: /assets/uploads/ia_clima_434x280.png
 first_image: /assets/uploads/ia_clima_434x280.png
 second_image: /assets/uploads/ia_clima_434x280.png
-author_name: Francisco Vallés
+author_name: Comtraining
 comments: false
 tags:
   - Clima Laboral
