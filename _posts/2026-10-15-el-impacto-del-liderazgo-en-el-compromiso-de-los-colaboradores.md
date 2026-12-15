@@ -5,7 +5,7 @@ date: 2026-10-15T10:17:00.000-03:00
 post_image: /assets/uploads/imagen_liderazgo_compromiso_434x280.png
 first_image: /assets/uploads/imagen_liderazgo_compromiso_434x280.png
 second_image: /assets/uploads/imagen_liderazgo_compromiso_434x280.png
-author_name: Francisco Vallés
+author_name: Comtraining
 comments: true
 tags:
   - Liderazgo
