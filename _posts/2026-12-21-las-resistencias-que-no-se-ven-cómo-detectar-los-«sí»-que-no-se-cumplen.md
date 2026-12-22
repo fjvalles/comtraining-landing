@@ -7,6 +7,8 @@ first_image: /assets/uploads/academy-comtraining.png
 second_image: /assets/uploads/academy-comtraining.png
 author_name: Francisco Vallés
 comments: true
+tags:
+  - gestión del cambio
 ---
 
 
