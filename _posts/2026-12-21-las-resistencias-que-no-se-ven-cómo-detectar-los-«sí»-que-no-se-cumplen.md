@@ -20,10 +20,10 @@ En las organizaciones, esta es una de las formas más silenciosas de resistencia
 
 Hay algunas señales que conviene observar:
 
-1. **El acuerdo sin acción**. Las personas aceptan las decisiones, pero no modifican sus comportamientos. El discurso avanza más rápido que la realidad.
-2. **La postergación permanente**. Siempre aparece una urgencia, una dependencia o una razón válida para dejar el cambio para después.
-3. **La participación sin compromiso**. Las personas asisten, escuchan y participan, pero no asumen responsabilidades concretas ni se involucran en la implementación.
-4. **El regreso a las viejas prácticas**. Después de un impulso inicial, los equipos vuelven gradualmente a sus hábitos anteriores. Lo conocido termina imponiéndose sobre lo acordado.
+* **El acuerdo sin acción**. Las personas aceptan las decisiones, pero no modifican sus comportamientos. El discurso avanza más rápido que la realidad.
+* **La postergación permanente**. Siempre aparece una urgencia, una dependencia o una razón válida para dejar el cambio para después.
+* **La participación sin compromiso**. Las personas asisten, escuchan y participan, pero no asumen responsabilidades concretas ni se involucran en la implementación.
+* **El regreso a las viejas prácticas**. Después de un impulso inicial, los equipos vuelven gradualmente a sus hábitos anteriores. Lo conocido termina imponiéndose sobre lo acordado.
 
 Estas señales no necesariamente revelan falta de voluntad. Muchas veces expresan temores, pérdida de confianza, incertidumbre, falta de recursos o simplemente la dificultad de abandonar formas de trabajo que durante años dieron seguridad.
 
