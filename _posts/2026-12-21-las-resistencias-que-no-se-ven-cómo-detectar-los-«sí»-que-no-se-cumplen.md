@@ -2,9 +2,9 @@
 layout: post
 title: "Las resistencias que no se ven: cómo detectar los «sí» que no se cumplen"
 date: 2026-12-21T11:47:00.000-03:00
-post_image: /assets/uploads/taller_alto_impacto.png
-first_image: /assets/uploads/b1.jpg
-second_image: /assets/uploads/alto-impacto.png
+post_image: /assets/uploads/imagen_434x280.png
+first_image: /assets/uploads/academy-comtraining.png
+second_image: /assets/uploads/academy-comtraining.png
 author_name: Francisco Vallés
 comments: true
 ---
